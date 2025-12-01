@@ -1,4 +1,4 @@
-haiii :D
+haiii!!! :O
 
-this is a random folder from when i was learning classes & objects in c++ !!
-it's not very useful !!! sorry :P
+this is a random folder from a computer lab when i was learning classes & objects in c++ !!
+it's pretty useless overall :P
